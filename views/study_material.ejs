@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STUDY MATERIAL</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url('1.jpg') no-repeat center center/cover;
+  position: relative;
+  min-height: 100vh;
+  opacity:100px;
+  color: #000;
+  overflow-x: hidden;
+}
+body::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(255, 255, 255, 0.85); /* white overlay for readability */
+  z-index: -1;
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(90deg, #920f5f, #6dd5ed);
+  color: #fff;
+  animation: fadeInDown 1.5s ease;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+header p {
+  font-size: 1rem;
+  margin-top: 10px;
+  color: #f2f2f2;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  animation: fadeInUp 1.5s ease;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 25px;
+  padding: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: zoomIn 1.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(33, 147, 176, 0.3);
+}
+
+.card h2 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #de41a2;
+}
+
+.card p {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.card a {
+  display: inline-block;
+  padding: 8px 14px;
+  background: #70dbf8;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.card a:hover {
+  background: #8e1d41;
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from {opacity: 0; transform: translateY(-30px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes fadeInUp {
+  from {opacity: 0; transform: translateY(30px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes zoomIn {
+  from {opacity: 0; transform: scale(0.8);}
+  to {opacity: 1; transform: scale(1);}
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>📚 STUDY MATERIAL 📚</h1>
+  <h1>Your one-stop place for ebooks and references</h1>
+</header>
+
+<div class="container">
+<div class="card">
+<h2>Calculus: Early Transcendentals</h2>
+<p>Author: James Stewart</p>
+<a href="https://math.libretexts.org/Bookshelves/Calculus/Book:_Calculus_(OpenStax)" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>COMPUTER SCIENCE</h2>
+<p>NCERT</p>
+<a href="https://cbseacademic.nic.in/web_material/doc/cs/2_Computer_Science_Python_ClassXII.pdf
+" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>Organic Chemistry</h2>
+<p>Author: Paula Y. Bruice</p>
+<a href="https://open.umn.edu/opentextbooks/textbooks/organic-chemistry-with-a-biological-emphasis" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>Artificial Intelligence: A Modern Approach</h2>
+<p>Authors: Russell, Norvig</p>
+<a href="https://ia902606.us.archive.org/6/items/aimodernapproach/aimodernapproach.pdf" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>General Chemistry</h2>
+<p>OpenStax Resource</p>
+<a href="https://openstax.org/books/chemistry/pages/1-introduction" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>Operating Systems: Three Easy Pieces</h2>
+<p>Authors: Remzi H. Arpaci-Dusseau, Andrea C. Arpaci-Dusseau</p>
+<a href="https://pages.cs.wisc.edu/~remzi/OSTEP/" target="_blank">Read Ebook</a>
+</div>
+</div>
+
+<div class="container">
+<div class="card">
+<h2>MATHEMATICS</h2>
+<p>NCERT</p>
+<a href="https://ncert.nic.in/textbook.php?lemh1=0-6" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>PHYSICS</h2>
+<p>NCERT</p>
+<a href="https://ncert.nic.in/textbook.php?leph1=0-8
+" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>GEOGRAPHY</h2>
+<p>NCERT</p>
+<a href="https://ncert.nic.in/textbook.php?legy1=0-8
+" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>Enterpreneurship</h2>
+<p>NCERT</p>
+<a href="https://cbseacademic.nic.in/web_material/Circulars/2014/18_Enterpreneurship_Book.pdf
+" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2></h2>
+<p>BIOLOGY</p>
+<a href="https://ncert.nic.in/textbook.php?lebo1=0-13
+" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>HISTORY</h2>
+<p>NCERT</p>
+<a href="https://ncert.nic.in/textbook.php?lehs1=0-4
+" target="_blank">Read Ebook</a>
+</div>
+</div>
+
+<div class="container">
+<div class="card">
+<h2>Authors:Java-- The Complete Reference</h2>
+<p>Herbert Schildt</p>
+<a href="https://www.sietk.org/downloads/javabook.pdf" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>The Lean Startup </h2>
+<p>Authors:Eric Ries </p>
+<a href="https://ia800509.us.archive.org/7/items/TheLeanStartupErickRies/The%20Lean%20Startup%20-%20Erick%20Ries.pdf
+" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>To Kill a Mockingbird </h2>
+<p>Authors:Harper Lee</p>
+<a href="https://giove.isti.cnr.it/demo/eread/libri/angry/mockingbird.pdf
+" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>The Elements of Journalism</h2>
+<p>Bill Kovach and Tom Rosenstiel</p>
+<a href="https://cdn.bookey.app/files/pdf/book/en/the-elements-of-journalism.pdf
+" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2></h2>
+<p>BIOLOGY</p>
+<a href="https://ncert.nic.in/textbook.php?lebo1=0-13
+" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>HISTORY</h2>
+<p>NCERT</p>
+<a href="https://ncert.nic.in/textbook.php?lehs1=0-4
+" target="_blank">Read Ebook</a>
+</div>
+</div>
+
+<div class="container">
+<div class="card">
+<h2>Calculus: Early Transcendentals</h2>
+<p>Author: James Stewart</p>
+<a href="https://math.libretexts.org/Bookshelves/Calculus/Book:Calculus(OpenStax)" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>COMPUTER SCIENCE</h2>
+<p>NCERT</p>
+<a href="https://cbseacademic.nic.in/web_material/doc/cs/2_Computer_Science_Python_ClassXII.pdf
+" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>Organic Chemistry</h2>
+<p>Author: Paula Y. Bruice</p>
+<a href="https://open.umn.edu/opentextbooks/textbooks/organic-chemistry-with-a-biological-emphasis" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>Artificial Intelligence: A Modern Approach</h2>
+<p>Authors: Russell, Norvig</p>
+<a href="https://ia902606.us.archive.org/6/items/aimodernapproach/aimodernapproach.pdf" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>Chemistry</h2>
+<p>OpenStax Resource</p>
+<a href="https://openstax.org/books/chemistry/pages/1-introduction" target="_blank">Read Ebook</a>
+</div>
+
+<div class="card">
+<h2>Operating Systems</h2>
+<p>Authors: Remzi H. Arpaci-Dusseau, Andrea C. Arpaci-Dusseau</p>
+<a href="https://pages.cs.wisc.edu/~remzi/OSTEP/" target="_blank">Read Ebook</a>
+</div>
+</div>
+
+<div class="container">
+<div class="card">
+<h2>Calculus: Early Transcendentals</h2>
+<p>Author: James Stewart</p>
+<a href="https://math.libretexts.org/Bookshelves/Calculus/Book:Calculus(OpenStax)" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>COMPUTER SCIENCE</h2>
+<p>NCERT</p>
+<a href="https://cbseacademic.nic.in/web_material/doc/cs/2_Computer_Science_Python_ClassXII.pdf
+" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>Organic Chemistry</h2>
+<p>Author: Paula Y. Bruice</p>
+<a href="https://open.umn.edu/opentextbooks/textbooks/organic-chemistry-with-a-biological-emphasis" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>Artificial Intelligence: A Modern Approach</h2>
+<p>Authors: Russell, Norvig</p>
+<a href="https://ia902606.us.archive.org/6/items/aimodernapproach/aimodernapproach.pdf" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>General Chemistry</h2>
+<p>OpenStax Resource</p>
+<a href="https://openstax.org/books/chemistry/pages/1-introduction" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>Operating Systems: Three Easy Pieces</h2>
+<p>Authors: Remzi H. Arpaci-Dusseau, Andrea C. Arpaci-Dusseau</p>
+<a href="https://pages.cs.wisc.edu/~remzi/OSTEP/" target="_blank">Read Ebook</a>
+</div>
+</div>
+
+<div class="container">
+<div class="card">
+<h2>Calculus: Early Transcendentals</h2>
+<p>Author: James Stewart</p>
+<a href="https://math.libretexts.org/Bookshelves/Calculus/Book:Calculus(OpenStax)" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>COMPUTER SCIENCE</h2>
+<p>NCERT</p>
+<a href="https://cbseacademic.nic.in/web_material/doc/cs/2_Computer_Science_Python_ClassXII.pdf
+" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>Organic Chemistry</h2>
+<p>Author: Paula Y. Bruice</p>
+<a href="https://open.umn.edu/opentextbooks/textbooks/organic-chemistry-with-a-biological-emphasis" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>Artificial Intelligence: A Modern Approach</h2>
+<p>Authors: Russell, Norvig</p>
+<a href="https://ia902606.us.archive.org/6/items/aimodernapproach/aimodernapproach.pdf" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>General Chemistry</h2>
+<p>OpenStax Resource</p>
+<a href="https://openstax.org/books/chemistry/pages/1-introduction" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>Operating Systems: Three Easy Pieces</h2>
+<p>Authors: Remzi H. Arpaci-Dusseau, Andrea C. Arpaci-Dusseau</p>
+<a href="https://pages.cs.wisc.edu/~remzi/OSTEP/" target="_blank">Read Ebook</a>
+</div>
+</div>
+
+<div class="container">
+<div class="card">
+<h2>Calculus: Early Transcendentals</h2>
+<p>Author: James Stewart</p>
+<a href="https://math.libretexts.org/Bookshelves/Calculus/Book:Calculus(OpenStax)" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>COMPUTER SCIENCE</h2>
+<p>NCERT</p>
+<a href="https://cbseacademic.nic.in/web_material/doc/cs/2_Computer_Science_Python_ClassXII.pdf
+" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>Organic Chemistry</h2>
+<p>Author: Paula Y. Bruice</p>
+<a href="https://open.umn.edu/opentextbooks/textbooks/organic-chemistry-with-a-biological-emphasis" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>Artificial Intelligence: A Modern Approach</h2>
+<p>Authors: Russell, Norvig</p>
+<a href="https://ia902606.us.archive.org/6/items/aimodernapproach/aimodernapproach.pdf" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>General Chemistry</h2>
+<p>OpenStax Resource</p>
+<a href="https://openstax.org/books/chemistry/pages/1-introduction" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>Operating Systems: Three Easy Pieces</h2>
+<p>Authors: Remzi H. Arpaci-Dusseau, Andrea C. Arpaci-Dusseau</p>
+<a href="https://pages.cs.wisc.edu/~remzi/OSTEP/" target="_blank">Read Ebook</a>
+</div>
+
+<div class="card">
+<h2>Artificial Intelligence: A Modern Approach</h2>
+<p>Authors: Russell, Norvig</p>
+<a href="https://ia902606.us.archive.org/6/items/aimodernapproach/aimodernapproach.pdf" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>General Chemistry</h2>
+<p>OpenStax Resource</p>
+<a href="https://openstax.org/books/chemistry/pages/1-introduction" target="_blank">Read Ebook</a>
+</div>
+
+
+<div class="card">
+<h2>Operating Systems: Three Easy Pieces</h2>
+<p>Authors: Remzi H. Arpaci-Dusseau, Andrea C. Arpaci-Dusseau</p>
+<a href="https://pages.cs.wisc.edu/~remzi/OSTEP/" target="_blank">Read Ebook</a>
+</div>
+</div>
+
+</body>
+</html>
+</html>

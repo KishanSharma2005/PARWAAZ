@@ -25,7 +25,9 @@ router.get('/schlorship', (req,res) => {
     res.render('schlorship')
 })
 
-
+router.get('/study-material', (req,res) => {
+    res.render('study_material')
+})
 
 
 
